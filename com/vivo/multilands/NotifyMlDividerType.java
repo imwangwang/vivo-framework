@@ -1,0 +1,10 @@
+package com.vivo.multilands;
+
+/* loaded from: classes.dex */
+public enum NotifyMlDividerType {
+    TYPE_TASK_FRAGMENT_TRANSITION_STARTED,
+    TYPE_TASK_FRAGMENT_TRANSITION_FINISHED,
+    TYPE_TASK_FRAGMENT_ALL_DRAWN,
+    TYPE_NAV_HEIGHT_CHANGED,
+    TYPE_PERMISSION_ACTIVITY_STARTED
+}

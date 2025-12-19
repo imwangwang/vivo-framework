@@ -1,0 +1,51 @@
+package com.vivo.multilands.springkit.scorller;
+
+/* loaded from: classes.dex */
+public class ConstantsOverScroller {
+    static final float ACCELERATE_SECOND_RATE = 2.0f;
+    public static final float DEFAULT_FLING_FRICTION = 2.0f;
+    public static final double DEFAULT_FLING_LINEAR_FRICTION_K = -6.0E-4d;
+    public static final double DEFAULT_FLING_LINEAR_FRICTION_START_VEL = 2000.0d;
+    public static final int DEFAULT_MAX_OVER = 1000;
+    public static final float DEFAULT_SPRING_BOUNDEND1_FRICTION = 45.0f;
+    public static final float DEFAULT_SPRING_BOUNDEND1_TENSION = 260.0f;
+    public static final float DEFAULT_SPRING_BOUND_FRICTION = 26.0f;
+    public static final float DEFAULT_SPRING_BOUND_TENSION = 120.0f;
+    public static final float DEFAULT_SPRING_CUBICCONFIG_FRICTION = 26.0f;
+    public static final float DEFAULT_SPRING_CUBICCONFIG_TENSION = 176.0f;
+    public static final float DEFAULT_SPRING_CUBICRELAYCONFIG1_FRICTION = 56.0f;
+    public static final float DEFAULT_SPRING_CUBICRELAYCONFIG1_TENSION = 600.0f;
+    public static final float DEFAULT_SPRING_CUBICRELAYCONFIG2_FRICTION = 28.0f;
+    public static final float DEFAULT_SPRING_CUBICRELAYCONFIG2_TENSION = 196.0f;
+    public static final float DEFAULT_SPRING_RELAY_RATIO1 = 0.9f;
+    public static final float DEFAULT_SPRING_RELAY_RATIO1S = 0.7f;
+    public static final float DEFAULT_SPRING_REST_DISPLACEMENT = 0.5f;
+    public static final float DEFAULT_SPRING_REST_SPEED = 10.0f;
+    public static final float DEFAULT_SPRING_SCROLLINGCONFIG_FRICTION = 8.0f;
+    public static final float DEFAULT_SPRING_SCROLLINGCONFIG_TENSION = 15.5f;
+    static final double FLING_DELTA_TIME_DEVIATION_MAX = 1.5d;
+    static final double FLING_DELTA_TIME_DEVIATION_MIN = 0.5d;
+    static final int MIN_PHYSICAL_FLING_VELOCITY = 750;
+    static final int REST_THRESHOLD_VELOCITY = 25;
+    public static final int SPRING_MODE_BOUND = 2;
+    public static final int SPRING_MODE_CUBIC = 1;
+    public static final int SPRING_MODE_WATER = 0;
+    static final int S_ACCELERATE_FIFTH_COUNT = 12;
+    static final int S_ACCELERATE_FIRST_COUNT = 8;
+    static final int S_ACCELERATE_FOURTH_COUNT = 11;
+    static final int S_ACCELERATE_SECOND_COUNT = 9;
+    static final int S_ACCELERATE_SIXTH_COUNT = 13;
+    static final int S_ACCELERATE_THIRD_COUNT = 10;
+    static final int FLING_MAX_VELOCITY = 180000;
+    static int S_MAX_FLING_VELOCITY = FLING_MAX_VELOCITY;
+    static int S_REST_THRESHOLD_VELOCITY = 25;
+    static final int FLYWHEEL_MIN_OLDVELOCITY = 2300;
+    static int S_MIN_FLYWHEEL_OLDVELOCITY = FLYWHEEL_MIN_OLDVELOCITY;
+    static final int FLYWHEEL_MIN_NEWVELOCITY = 12000;
+    static int S_MIN_FLYWHEEL_NEWVELOCITY = FLYWHEEL_MIN_NEWVELOCITY;
+    static final long FLYWHEEL_MAX_INTERVAL = 700;
+    static long S_MAX_FLYWHEEL_INTERVAL = FLYWHEEL_MAX_INTERVAL;
+    static final float ACCELERATE_FIRST_RATE = 1.5f;
+    static float S_ACCELERATE_FIRST_RATE = ACCELERATE_FIRST_RATE;
+    static float S_ACCELERATE_SECOND_RATE = 2.0f;
+}
